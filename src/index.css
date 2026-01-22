@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.mongo{
+    filter: brightness(60%);
+}
+
+.mongo:hover{
+    filter: brightness(100%);
+    cursor: pointer;
+}
+
+.right a {
+    color: #000; 
+    text-decoration: none; 
+    position: relative;
+    transition: color 0.3s ease, transform 0.3s ease; 
+  }
+  
+  .right a:hover {
+    color: #016D5A; 
+    transform: scale(1.1); 
+  }
+  
+
+  .right a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px; 
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #016D5A;
+    transition: width 0.3s ease; 
+  }
+ 
+  .right a:hover::after {
+    width: 100%;
+  }
+  
+  .right button {
+    transition: background-color 0.3s ease;
+  }
+  
+  .right button:hover {
+    background-color: #014c3d;
+  }
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 1.5s ease-out forwards;
+}
+
+@keyframes slideIn {
+  0% {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-slideIn {
+  animation: slideIn 1s ease-out forwards;
+  animation-delay: 0.5s; 
+}
+
+  
